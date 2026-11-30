@@ -1,4 +1,4 @@
-# Abyssal Garden
+# Underwater Garden
 
 **A dreamy underwater world you can swim through, right in your browser.**
 
